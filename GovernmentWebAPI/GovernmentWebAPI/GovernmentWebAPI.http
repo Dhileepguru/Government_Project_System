@@ -1,0 +1,6 @@
+@GovernmentWebAPI_HostAddress = http://localhost:5228
+
+GET {{GovernmentWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
